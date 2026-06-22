@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "stage=0,facing=south": { "model": "trmt:block/eroded_sand"},
+    "stage=0,facing=west":  { "model": "trmt:block/eroded_sand",  "y": 90 },
+    "stage=0,facing=north": { "model": "trmt:block/eroded_sand",  "y": 180 },
+    "stage=0,facing=east":  { "model": "trmt:block/eroded_sand",  "y": 270 },
+    "stage=1,facing=south": { "model": "trmt:block/eroded_sand_s1" },
+    "stage=1,facing=west":  { "model": "trmt:block/eroded_sand_s1", "y": 90 },
+    "stage=1,facing=north": { "model": "trmt:block/eroded_sand_s1", "y": 180 },
+    "stage=1,facing=east":  { "model": "trmt:block/eroded_sand_s1", "y": 270 },
+    "stage=2,facing=south": { "model": "trmt:block/eroded_sand_s2" },
+    "stage=2,facing=west":  { "model": "trmt:block/eroded_sand_s2", "y": 90 },
+    "stage=2,facing=north": { "model": "trmt:block/eroded_sand_s2", "y": 180 },
+    "stage=2,facing=east":  { "model": "trmt:block/eroded_sand_s2", "y": 270 },
+    "stage=3,facing=south": { "model": "trmt:block/eroded_sand_s3" },
+    "stage=3,facing=west":  { "model": "trmt:block/eroded_sand_s3", "y": 90 },
+    "stage=3,facing=north": { "model": "trmt:block/eroded_sand_s3", "y": 180 },
+    "stage=3,facing=east":  { "model": "trmt:block/eroded_sand_s3", "y": 270 },
+    "stage=4,facing=south": { "model": "trmt:block/eroded_sand_s4" },
+    "stage=4,facing=west":  { "model": "trmt:block/eroded_sand_s4", "y": 90 },
+    "stage=4,facing=north": { "model": "trmt:block/eroded_sand_s4", "y": 180 },
+    "stage=4,facing=east":  { "model": "trmt:block/eroded_sand_s4", "y": 270 }
+  }
+}
